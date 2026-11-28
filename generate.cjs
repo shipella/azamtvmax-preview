@@ -30,7 +30,9 @@ function create(list){
   if(tiles.length===10)break;
  }
  if(!tiles.length)throw Error('No valid Trending tiles; retain the previous feed');
- return {expires:Math.floor(Date.now()/1000)+3600,sections:[{title:'Trending on AzamTV MAX',tiles}]};
+ // Six hours, not one: the hourly workflow can be delayed or fail, and an
+ // expired feed makes Samsung drop the whole preview. One week is the limit.
+ return {expires:Math.floor(Date.now()/1000)+21600,sections:[{title:'Trending on AzamTV MAX',tiles}]};
 }
 async function main(){
  const config=await get('config-service/pub/v1/platform-configs'),c=config.data?.[0]?.data;
