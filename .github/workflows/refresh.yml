@@ -17,6 +17,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - run: node --test generate.test.cjs
       - run: node generate.cjs
       - name: Commit only public feed metadata
         run: |

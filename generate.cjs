@@ -18,14 +18,14 @@ function create(list){
  const seen=new Set(),tiles=[];
  for(const item of list){
   const id=item.id||item.contentId,type=String(item.contentType||'').toLowerCase();
-  if(!/^[a-zA-Z0-9_-]{1,100}$/.test(id||'')||!/^(movie|series|channel|episode|season|live_video)$/.test(type)||seen.has(type+':'+id))continue;
+  if(typeof id!=='string'||!/^[a-zA-Z0-9_-]{1,100}$/.test(id)||!/^(movie|series|channel|episode|season|live_video)$/.test(type)||seen.has(type+':'+id))continue;
   const raw=item.webBannerImage||item.thumbnailImage||item.boxCoverImage||item.posterImage;
   if(typeof raw!=='string'||/^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(raw)&&!/^https:\/\//i.test(raw))continue;
   const source=/^https:\/\//i.test(raw)?raw:'https://ds.aztv.videoready.tv/'+raw.replace(/^\/+/,'');
   const title=String(item.title||item.defaultTitle||'Content details').slice(0,100);
   seen.add(type+':'+id);
   tiles.push({title,image_ratio:'16by9',
-   image_url:'https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_auto,w_640/'+source,
+   image_url:'https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/'+source,
    action_data:JSON.stringify({id,type,title}),is_playable:false});
   if(tiles.length===10)break;
  }
