@@ -1,5 +1,5 @@
 {
-  "expires": 1795892419,
+  "expires": 1795892593,
   "sections": [
     {
       "title": "Trending on AzamTV MAX",
@@ -7,70 +7,70 @@
         {
           "title": "Azam Sports 1 HD",
           "image_ratio": "16by9",
-          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_auto,w_640/https://ds.aztv.videoready.tv/util/1795774692719-NBC-WebBannerREVISED.png",
+          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1795774692719-NBC-WebBannerREVISED.png",
           "action_data": "{\"id\":\"CH-3974c2cd-9ec4-4d03-82b1-9c993973e487\",\"type\":\"channel\",\"title\":\"Azam Sports 1 HD\"}",
           "is_playable": false
         },
         {
           "title": "Azam Sports 2 HD",
           "image_ratio": "16by9",
-          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_auto,w_640/https://ds.aztv.videoready.tv/util/1795763727326-CAFCHAMPIONSLEAGUE2-CoverImage.png",
+          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1795763727326-CAFCHAMPIONSLEAGUE2-CoverImage.png",
           "action_data": "{\"id\":\"CH-671a5262-f771-4691-b968-8a63d88a1e53\",\"type\":\"channel\",\"title\":\"Azam Sports 2 HD\"}",
           "is_playable": false
         },
         {
           "title": "Sinema Zetu",
           "image_ratio": "16by9",
-          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_auto,w_640/https://ds.aztv.videoready.tv/util/1795860307300-MIAKA30YABONGOFLEVA-WebBanner.png",
+          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1795860307300-MIAKA30YABONGOFLEVA-WebBanner.png",
           "action_data": "{\"id\":\"688cb98063a66635c9fd42ec\",\"type\":\"channel\",\"title\":\"Sinema Zetu\"}",
           "is_playable": false
         },
         {
           "title": "Azam TWO",
           "image_ratio": "16by9",
-          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_auto,w_640/https://ds.aztv.videoready.tv/util/1795537278551-LAYLI-WebBanner.png",
+          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1795537278551-LAYLI-WebBanner.png",
           "action_data": "{\"id\":\"6a4a247f06c6bb2b483bc570\",\"type\":\"channel\",\"title\":\"Azam TWO\"}",
           "is_playable": false
         },
         {
           "title": "Travelxp HD",
           "image_ratio": "16by9",
-          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_auto,w_640/https://ds.aztv.videoready.tv/util/1746375428906-WhatsAppImage2025-05-03at13.36.58_abb5e4d2.jpg",
+          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1746375428906-WhatsAppImage2025-05-03at13.36.58_abb5e4d2.jpg",
           "action_data": "{\"id\":\"68075b453953f75622b789da\",\"type\":\"channel\",\"title\":\"Travelxp HD\"}",
           "is_playable": false
         },
         {
           "title": "Boing",
           "image_ratio": "16by9",
-          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_auto,w_640/https://ds.aztv.videoready.tv/util/1775807842228-BOING-Webbanner.png",
+          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1775807842228-BOING-Webbanner.png",
           "action_data": "{\"id\":\"69d87e187f78290bfef0fcc5\",\"type\":\"channel\",\"title\":\"Boing\"}",
           "is_playable": false
         },
         {
           "title": "BCN",
           "image_ratio": "16by9",
-          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_auto,w_640/https://ds.aztv.videoready.tv/util/1780759140173-BCN-WebBanner.png",
+          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1780759140173-BCN-WebBanner.png",
           "action_data": "{\"id\":\"69cceece7f78290bfef0fcc0\",\"type\":\"channel\",\"title\":\"BCN\"}",
           "is_playable": false
         },
         {
           "title": "Bakora",
           "image_ratio": "16by9",
-          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_auto,w_640/https://ds.aztv.videoready.tv/util/1791295128650-BAKORA-WEBBANNER.png",
+          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1791295128650-BAKORA-WEBBANNER.png",
           "action_data": "{\"id\":\"6ac4ba5f2ace7312b1e44ddf\",\"type\":\"series\",\"title\":\"Bakora\"}",
           "is_playable": false
         },
         {
           "title": "Foodies",
           "image_ratio": "16by9",
-          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_auto,w_640/https://ds.aztv.videoready.tv/util/1752572352456-Foodies_WebImagebanner.png",
+          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1752572352456-Foodies_WebImagebanner.png",
           "action_data": "{\"id\":\"CH-5d0b761e-02f1-470a-804e-c771ed83e38f\",\"type\":\"channel\",\"title\":\"Foodies\"}",
           "is_playable": false
         },
         {
           "title": "Nina TV",
           "image_ratio": "16by9",
-          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_auto,w_640/https://ds.aztv.videoready.tv/util/1753882055193-NinaTv_coverImage_1x_1.png",
+          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1753882055193-NinaTv_coverImage_1x_1.png",
           "action_data": "{\"id\":\"CH-2489dc89-c989-4b3c-ad9c-20560ab0d5a8\",\"type\":\"channel\",\"title\":\"Nina TV\"}",
           "is_playable": false
         }
