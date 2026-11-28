@@ -1,44 +1,9 @@
 {
-  "expires": 1795914227,
+  "expires": 1795930791,
   "sections": [
     {
       "title": "Trending on AzamTV MAX",
       "tiles": [
-        {
-          "title": "Sinema Zetu",
-          "image_ratio": "16by9",
-          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1795860307300-MIAKA30YABONGOFLEVA-WebBanner.png",
-          "action_data": "{\"id\":\"688cb98063a66635c9fd42ec\",\"type\":\"channel\",\"title\":\"Sinema Zetu\"}",
-          "is_playable": false
-        },
-        {
-          "title": "Azam Sports 5 HD",
-          "image_ratio": "16by9",
-          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1795860651700-SAFARIFIELDCHALLENGE-WebBanner_upscayl_3x_upscayl-standard-4x.png",
-          "action_data": "{\"id\":\"6a9e852599621f1ba92289cb\",\"type\":\"channel\",\"title\":\"Azam Sports 5 HD\"}",
-          "is_playable": false
-        },
-        {
-          "title": "Azam TWO",
-          "image_ratio": "16by9",
-          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1795537278551-LAYLI-WebBanner.png",
-          "action_data": "{\"id\":\"6a4a247f06c6bb2b483bc570\",\"type\":\"channel\",\"title\":\"Azam TWO\"}",
-          "is_playable": false
-        },
-        {
-          "title": "Azam ONE",
-          "image_ratio": "16by9",
-          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1795765046434-JackRyan-WebBanner.jpg",
-          "action_data": "{\"id\":\"6880e97da5050961320d1557\",\"type\":\"channel\",\"title\":\"Azam ONE\"}",
-          "is_playable": false
-        },
-        {
-          "title": "Bakora",
-          "image_ratio": "16by9",
-          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1791295128650-BAKORA-WEBBANNER.png",
-          "action_data": "{\"id\":\"6ac4ba5f2ace7312b1e44ddf\",\"type\":\"series\",\"title\":\"Bakora\"}",
-          "is_playable": false
-        },
         {
           "title": "Azam Sports 1 HD",
           "image_ratio": "16by9",
@@ -54,24 +19,59 @@
           "is_playable": false
         },
         {
-          "title": "Azam Sports 3 HD",
+          "title": "Sinema Zetu",
           "image_ratio": "16by9",
-          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1795764063911-sportpesaleaguewebbanner2627.jpg.jpeg",
-          "action_data": "{\"id\":\"CH-a8f7959c-f424-4064-8b71-6c125da488ff\",\"type\":\"channel\",\"title\":\"Azam Sports 3 HD\"}",
+          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1795860307300-MIAKA30YABONGOFLEVA-WebBanner.png",
+          "action_data": "{\"id\":\"688cb98063a66635c9fd42ec\",\"type\":\"channel\",\"title\":\"Sinema Zetu\"}",
           "is_playable": false
         },
         {
-          "title": "Azam Sports 4 HD",
+          "title": "Azam TWO",
           "image_ratio": "16by9",
-          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1792985307691-LaLiga-WebBanner.png",
-          "action_data": "{\"id\":\"6a2d199d6730074e79921e4d\",\"type\":\"channel\",\"title\":\"Azam Sports 4 HD\"}",
+          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1795537278551-LAYLI-WebBanner.png",
+          "action_data": "{\"id\":\"6a4a247f06c6bb2b483bc570\",\"type\":\"channel\",\"title\":\"Azam TWO\"}",
           "is_playable": false
         },
         {
-          "title": "BSS SEASON 16 - 360 ARUSHA",
+          "title": "Travelxp HD",
           "image_ratio": "16by9",
-          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1789114210132-BSSARUSHA360-CoverImage.png",
-          "action_data": "{\"id\":\"6a9e6ded99621f1ba92289c2\",\"type\":\"series\",\"title\":\"BSS SEASON 16 - 360 ARUSHA\"}",
+          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1746375428906-WhatsAppImage2025-05-03at13.36.58_abb5e4d2.jpg",
+          "action_data": "{\"id\":\"68075b453953f75622b789da\",\"type\":\"channel\",\"title\":\"Travelxp HD\"}",
+          "is_playable": false
+        },
+        {
+          "title": "Boing",
+          "image_ratio": "16by9",
+          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1775807842228-BOING-Webbanner.png",
+          "action_data": "{\"id\":\"69d87e187f78290bfef0fcc5\",\"type\":\"channel\",\"title\":\"Boing\"}",
+          "is_playable": false
+        },
+        {
+          "title": "BCN",
+          "image_ratio": "16by9",
+          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1780759140173-BCN-WebBanner.png",
+          "action_data": "{\"id\":\"69cceece7f78290bfef0fcc0\",\"type\":\"channel\",\"title\":\"BCN\"}",
+          "is_playable": false
+        },
+        {
+          "title": "Bakora",
+          "image_ratio": "16by9",
+          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1791295128650-BAKORA-WEBBANNER.png",
+          "action_data": "{\"id\":\"6ac4ba5f2ace7312b1e44ddf\",\"type\":\"series\",\"title\":\"Bakora\"}",
+          "is_playable": false
+        },
+        {
+          "title": "Foodies",
+          "image_ratio": "16by9",
+          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1752572352456-Foodies_WebImagebanner.png",
+          "action_data": "{\"id\":\"CH-5d0b761e-02f1-470a-804e-c771ed83e38f\",\"type\":\"channel\",\"title\":\"Foodies\"}",
+          "is_playable": false
+        },
+        {
+          "title": "Nina TV",
+          "image_ratio": "16by9",
+          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1753882055193-NinaTv_coverImage_1x_1.png",
+          "action_data": "{\"id\":\"CH-2489dc89-c989-4b3c-ad9c-20560ab0d5a8\",\"type\":\"channel\",\"title\":\"Nina TV\"}",
           "is_playable": false
         }
       ]
