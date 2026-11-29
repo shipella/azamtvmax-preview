@@ -1,5 +1,5 @@
 {
-  "expires": 1795930791,
+  "expires": 1795958719,
   "sections": [
     {
       "title": "Trending on AzamTV MAX",
@@ -21,7 +21,7 @@
         {
           "title": "Sinema Zetu",
           "image_ratio": "16by9",
-          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1795860307300-MIAKA30YABONGOFLEVA-WebBanner.png",
+          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1795935993954-TALAKA-WebBanner.png",
           "action_data": "{\"id\":\"688cb98063a66635c9fd42ec\",\"type\":\"channel\",\"title\":\"Sinema Zetu\"}",
           "is_playable": false
         },
