@@ -1,5 +1,5 @@
 {
-  "expires": 1796385411,
+  "expires": 1796417386,
   "sections": [
     {
       "title": "Trending on AzamTV MAX",
@@ -14,7 +14,7 @@
         {
           "title": "Azam Sports 2 HD",
           "image_ratio": "16by9",
-          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1796233518537-CAFCHAMPIONSLEAGUE-WebBanner.png",
+          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1796366363290-CAFCONFEDERATIONCUPAZAMFC-WebBanner.png",
           "action_data": "{\"id\":\"CH-671a5262-f771-4691-b968-8a63d88a1e53\",\"type\":\"channel\",\"title\":\"Azam Sports 2 HD\"}",
           "is_playable": false
         },
