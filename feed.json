@@ -1,5 +1,5 @@
 {
-  "expires": 1796635773,
+  "expires": 1796678292,
   "sections": [
     {
       "title": "Trending on AzamTV MAX",
@@ -14,7 +14,7 @@
         {
           "title": "Azam Sports 2 HD",
           "image_ratio": "16by9",
-          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1796410409781-CAFCHAMPIONSLEAGUE-WebBanner.png",
+          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1796622817499-BUNDESLIGA-WebBanner_Image.png",
           "action_data": "{\"id\":\"CH-671a5262-f771-4691-b968-8a63d88a1e53\",\"type\":\"channel\",\"title\":\"Azam Sports 2 HD\"}",
           "is_playable": false
         },
@@ -28,7 +28,7 @@
         {
           "title": "Azam TWO",
           "image_ratio": "16by9",
-          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1795537278551-LAYLI-WebBanner.png",
+          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1796642091900-SHADOW-WebBanner.png",
           "action_data": "{\"id\":\"6a4a247f06c6bb2b483bc570\",\"type\":\"channel\",\"title\":\"Azam TWO\"}",
           "is_playable": false
         },
