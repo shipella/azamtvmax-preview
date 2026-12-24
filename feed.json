@@ -1,5 +1,5 @@
 {
-  "expires": 1798151348,
+  "expires": 1798171119,
   "sections": [
     {
       "title": "Trending on AzamTV MAX",
@@ -7,7 +7,7 @@
         {
           "title": "Azam Sports 1 HD",
           "image_ratio": "16by9",
-          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1797095875781-NBC-WebBannerREVISED.png",
+          "image_url": "https://aztv.mr.videoready.tv/videoready/azam/image/fetch/f_jpg,fl_lossy,q_75,h_360,w_640,c_fill/https://ds.aztv.videoready.tv/util/1798142669053-CRDBFEDCUP-THISWEEKEND-WebBanner.png",
           "action_data": "{\"id\":\"CH-3974c2cd-9ec4-4d03-82b1-9c993973e487\",\"type\":\"channel\",\"title\":\"Azam Sports 1 HD\"}",
           "is_playable": false
         },
